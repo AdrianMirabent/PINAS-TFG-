@@ -1,0 +1,13 @@
+[Unit]
+Description=Reglas de salida de la honeynet de ARGUS
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/argus-firewall.sh
+
+[Install]
+WantedBy=multi-user.target
+

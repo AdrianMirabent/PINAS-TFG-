@@ -4,7 +4,7 @@ SUBNET="172.30.0.0/24"
 
 # esperar a que Docker haya creado la cadena
 for i in $(seq 1 30); do
-	iptables -n -L DOCKER-USER >/dev/null 2>81 && break
+	iptables -n -L DOCKER-USER >/dev/null 2>&1 && break
 	sleep 1
 done
 
