@@ -9,6 +9,6 @@ for i in $(seq 1 30); do
 done
 
 DROP=(DOCKER-USER -s "$SUBNET" ! -d "$SUBNET" -m conntrack --ctstate NEW -j DROP)
-LOG=(DOCKER-USER -s "$SUBNET" ! -d "$SUBNET" -m conntrack --ctstate NEW -j -m limit --limit 5/min -j LOG --log-prefix "ARGUS-EGRESS: ")
+LOG=(DOCKER-USER -s "$SUBNET" ! -d "$SUBNET" -m conntrack --ctstate NEW -m limit --limit 5/min -j LOG --log-prefix "ARGUS-EGRESS: ")
 iptables -C "${DROP[@]}" 2>/dev/null || iptables -I DOCKER-USER 1 "${DROP[@]:1}"
-iptables -C "${DROP[@]}" 2>/dev/null || iptables -I DOCKER-USER 1 "${LOG[@]:1}"
+iptables -C "${LOG[@]}" 2>/dev/null || iptables -I DOCKER-USER 1 "${LOG[@]:1}"
