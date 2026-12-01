@@ -27,5 +27,47 @@ resource "docker_container" "web" {
   }
 }
 
+resource "docker_image" "cowrie" {
+  name = "cowrie/cowrie:latest"
+}
+
+resource "docker_container" "cowrie" {
+  name    = "senuelo-ssh"
+  image   = docker_image.cowrie.image_id
+  restart = "unless-stopped"
+  memory  = 512
+
+  networks_advanced {
+    name = docker_network.honeynet.name
+  }
+
+  ports {
+    internal = 2222
+    external = var.puerto_ssh
+    ip       = var.ip_escucha
+  }
+
+  volumes {
+    host_path      = var.cowrie_logs_host
+    container_path = var.cowrie_logs_contenedor
+  }
+
+  volumes {
+    host_path      = var.cowrie_estado_host
+    container_path = var.cowrie_estado_contenedor
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
 
 

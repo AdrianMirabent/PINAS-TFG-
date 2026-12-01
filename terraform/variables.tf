@@ -17,29 +17,29 @@ variable "subred_honeynet" {
 }
 
 variable "puerto_ssh" {
-	description = "Puerto del host para la trampa SSH"
-	type = number
-	default = 2222
+  description = "Puerto del host para la trampa SSH"
+  type        = number
+  default     = 2222
 }
 
 variable "cowrie_logs_host" {
-	type = string
-	default = "/var/log/argus/cowrie"
+  type    = string
+  default = "/var/log/argus/cowrie"
 }
 
 variable "cowrie_logs_contenedor" {
-	description = "Ruta de registros dentro de la imagen"
-	type = string
-	default = "/cowrie/cowrie-git/var/log/cowrie"
+  description = "Ruta de registros dentro de la imagen"
+  type        = string
+  default     = "/cowrie/cowrie-git/var/log/cowrie"
 }
 
 variable "cowrie_estado_host" {
-	type = string
-	default = "/var/lib/argus/cowrie"
+  type    = string
+  default = "/var/lib/argus/cowrie"
 }
 
 variable "cowrie_estado_contenedor" {
-	description = "Ruta de estado dentro de la imagen"
-	type = string
-	default = "/cowrie/cowrie-git/var/lib/cowrie"
+  description = "Ruta de estado dentro de la imagen"
+  type        = string
+  default     = "/cowrie/cowrie-git/var/lib/cowrie"
 }
