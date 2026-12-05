@@ -13,3 +13,5 @@ Estructura del documento:
 
 ## Demo Funcional 2
 He recogido todos los pasos que realizado para montar toda la infrestructura.
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/d6d0148c-7146-4012-94ef-b975f5fac409" />
