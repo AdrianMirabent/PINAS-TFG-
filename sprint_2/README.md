@@ -1,4 +1,5 @@
 ## Memoria Incremental v2.0
+
 He realizado las modificaciones indicadas en el anterior Sprint, en la Memoria incremental v2.0
   * He introducido una portada. 
   * He intentado unificar el maquetado del documento. 
@@ -9,3 +10,6 @@ Estructura del documento:
   * Además, los bloques temáticos del RA2 los he incluido en los capítulos existentes, ya que su contenido encaja. 
   * El único capítulo que he creado es el 5, dedicada ya al diseño y arquitectura del proyecto. 
   * He puesto de color amarillo los módulos nuevos introducidos en el RA2. 
+
+## Demo Funcional 2
+He recogido todos los pasos que realizado para montar toda la infrestructura.
